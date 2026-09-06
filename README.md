@@ -4,7 +4,7 @@
 
 <img align='right' src='https://tva1.sinaimg.cn/large/0081Kckwly1glvd1xdo3vg305k05kaa0.gif' width='200"'>
 
-Email: dixilin@163.com
+Email: amazingzsys@gmail.com
 
 QQ：1085266067
 
