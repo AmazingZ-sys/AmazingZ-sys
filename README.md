@@ -1,29 +1,19 @@
-## <img src="https://tva1.sinaimg.cn/large/0081Kckwly1glvd0omkfzj30ds0dsaax.jpg" width=50>AmazingZ-sys's Github Page
+# Lin · AmazingZ-sys
 
+全栈工程师，主要使用 **TypeScript** 开发 Web 应用和 **Node.js** 服务，也参与 AI Agent 请求链路与模型网关的稳定性改进。
 
+[邮件联系](mailto:amazingzsys@gmail.com)
 
-<img align='right' src='https://tva1.sinaimg.cn/large/0081Kckwly1glvd1xdo3vg305k05kaa0.gif' width='200"'>
+## 代表项目
 
-Email: amazingzsys@gmail.com
+- **Psyduck** · 个人作品集与内容发布平台，已搭建可独立运行的 Next.js Web 和 Hono API，产品功能仍在开发中。[项目仓库](https://github.com/AmazingZ-sys/Psyduck)
+- **Trip Monitoring Client** · 使用 Electron 和 Python 构建跨平台票价监控客户端，支持机票与 12306 动车票价格对比、定时查询和 Docker 自托管。[源码](https://github.com/AmazingZ-sys/trip-monitoring-client) · [安装包](https://github.com/AmazingZ-sys/trip-monitoring-client/releases)
+- **Financial Radar** · 金融与链上数据研究工作台，使用 Vue 3 和 Hono 提供数据查询与规则告警，由 PostgreSQL 保存原始证据，Redis/BullMQ 调度采集任务。[项目仓库](https://github.com/AmazingZ-sys/financial-radar)
 
-QQ：1085266067
+## 开源贡献
 
-WeCheat：lz1085266067
+以下修复已合并到 QuantDinger 上游。
 
-Address: 北京市朝阳区望京街道
-
-[![GitHub followers](https://img.shields.io/github/followers/AmazingZ-sys?label=Follow&style=social)](https://github.com/AmazingZ-sys)
-[![blog](https://tva1.sinaimg.cn/large/0081Kckwly1glvd45veqbj300u00u7b2.jpg)](https://www.zhouxiaozhao.cn/)
-
-### Latest Blog posts
-<!-- BLOG-POST-LIST:START -->
-
-- [JavaScript学习笔记01-02](http://linzhi.group/views/%E5%89%8D%E7%AB%AF/JavaScript%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B001-02.html)
-
-- [学习笔记_JavaScript深度剖析](http://linzhi.group/views/%E5%89%8D%E7%AB%AF/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0_JavaScript%E6%B7%B1%E5%BA%A6%E5%89%96%E6%9E%90.html#%E5%87%BD%E6%95%B0%E5%BC%8F%E7%BC%96%E7%A8%8B)
-- [webpack学习实战](http://linzhi.group/views/%E5%89%8D%E7%AB%AF/%E6%B7%B1%E5%85%A5%E6%B5%85%E5%87%BAwebpack.html#%E5%89%8D%E8%A8%80)
-- [JavaScript数据结构和算法](http://linzhi.group/views/%E5%89%8D%E7%AB%AF/JavaScript%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%92%8C%E7%AE%97%E6%B3%95.html#%E5%89%8D%E8%A8%80)
-- [JavaScript基础复习](http://linzhi.group/views/%E5%89%8D%E7%AB%AF/JavaScript%E5%9F%BA%E7%A1%80.html#javascript%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B)
-  <!-- BLOG-POST-LIST:END -->
-
-[![Bioinformatics's github stats](https://github-readme-stats.vercel.app/api?username=AmazingZ-sys&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515&count_private=true)](http://www.linzhi.group)
+- 将请求超时上限传递到 AI 意图分类，并在前端为 AI 复核请求单独配置超时。[QuantDinger #373](https://github.com/OpenByteInc/QuantDinger/pull/373) · [QuantDinger-Vue #15](https://github.com/OpenByteInc/QuantDinger-Vue/pull/15)
+- 自定义模型网关明确拒绝 JSON 格式参数时，移除该参数并用同一模型重试。[QuantDinger #372](https://github.com/OpenByteInc/QuantDinger/pull/372)
+- 修复实盘策略复核的持仓查询，使其能读取未平仓仓位和浮动盈亏。[QuantDinger #371](https://github.com/OpenByteInc/QuantDinger/pull/371)
