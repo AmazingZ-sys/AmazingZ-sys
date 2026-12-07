@@ -9,6 +9,7 @@
 - **Psyduck** · 个人作品集与内容发布平台，已搭建可独立运行的 Next.js Web 和 Hono API，产品功能仍在开发中。[项目仓库](https://github.com/AmazingZ-sys/Psyduck)
 - **Trip Monitoring Client** · 使用 Electron 和 Python 构建跨平台票价监控客户端，支持机票与 12306 动车票价格对比、定时查询和 Docker 自托管。[源码](https://github.com/AmazingZ-sys/trip-monitoring-client) · [安装包](https://github.com/AmazingZ-sys/trip-monitoring-client/releases)
 - **Financial Radar** · 金融与链上数据研究工作台，使用 Vue 3 和 Hono 提供数据查询与规则告警，由 PostgreSQL 保存原始证据，Redis/BullMQ 调度采集任务。[项目仓库](https://github.com/AmazingZ-sys/financial-radar)
+- **Kazumi（独立维护的 fork）** · 基于 Flutter 和 Dart 增加剧集搜索与 TVBox 配置导入，维护 Android、iOS、macOS 和 Windows 的 GitHub Actions 构建与发布流程。[源码](https://github.com/AmazingZ-sys/Kazumi) · [发布版本](https://github.com/AmazingZ-sys/Kazumi/releases)
 
 ## 开源贡献
 
