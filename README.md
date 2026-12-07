@@ -1,6 +1,12 @@
 # Lin · AmazingZ-sys
 
-全栈工程师，用 **TypeScript** 开发 Web 应用，用 **Node.js** 和 **Python** 构建后端服务。Python 经验包括 Flask、Django REST Framework 接口和 Electron 应用的本地服务。也参与 AI Agent 请求链路与模型网关的稳定性改进。
+**全栈工程师 · Web / 跨端应用 / AI Agent**
+
+有 **7 年研发经验**，前端主要使用 **TypeScript、Vue 和 React**，后端与桌面端服务使用 **Node.js 和 Python**。
+
+- **跨端交付** · 主导 React Native 到 UniApp 3 的迁移，统一 iOS、Android、鸿蒙 NEXT 和小程序的开发与打包流程。
+- **后端与桌面端** · 参与 Node.js PDF 导出服务重构，用 Flask 和 Django REST Framework 开发后台与 AI 工具接口，并将 Python 本地服务随 Electron 应用打包分发。
+- **AI Agent** · 在 WonderCV 主导 Web 和移动端的流式交互，设计能处理跨分片响应的 SSE 解析器和 ReAct 串行工具调用队列，并实现多模态附件解析。
 
 **邮箱** `amazingzsys@gmail.com` · [个人网站](https://www.113324.xyz)
 
