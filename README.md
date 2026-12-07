@@ -1,6 +1,6 @@
 # Lin · AmazingZ-sys
 
-全栈工程师，主要使用 **TypeScript** 开发 Web 应用和 **Node.js** 服务，也参与 AI Agent 请求链路与模型网关的稳定性改进。
+全栈工程师，用 **TypeScript** 开发 Web 应用，用 **Node.js** 和 **Python** 构建后端服务。Python 经验包括 Flask、Django REST Framework 接口和 Electron 应用的本地服务。也参与 AI Agent 请求链路与模型网关的稳定性改进。
 
 **邮箱** `amazingzsys@gmail.com` · [个人网站](https://www.113324.xyz)
 
