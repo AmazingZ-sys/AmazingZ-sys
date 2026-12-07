@@ -17,3 +17,11 @@
 - 将请求超时上限传递到 AI 意图分类，并在前端为 AI 复核请求单独配置超时。[QuantDinger #373](https://github.com/OpenByteInc/QuantDinger/pull/373) · [QuantDinger-Vue #15](https://github.com/OpenByteInc/QuantDinger-Vue/pull/15)
 - 自定义模型网关明确拒绝 JSON 格式参数时，移除该参数并用同一模型重试。[QuantDinger #372](https://github.com/OpenByteInc/QuantDinger/pull/372)
 - 修复实盘策略复核的持仓查询，使其能读取未平仓仓位和浮动盈亏。[QuantDinger #371](https://github.com/OpenByteInc/QuantDinger/pull/371)
+
+## 贡献贪吃蛇
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmazingZ-sys/AmazingZ-sys/output/contribution-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmazingZ-sys/AmazingZ-sys/output/contribution-snake.svg">
+  <img alt="贪吃蛇逐格吃掉 GitHub 贡献日历的动画" src="https://raw.githubusercontent.com/AmazingZ-sys/AmazingZ-sys/output/contribution-snake.svg">
+</picture>
