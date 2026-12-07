@@ -2,7 +2,7 @@
 
 全栈工程师，主要使用 **TypeScript** 开发 Web 应用和 **Node.js** 服务，也参与 AI Agent 请求链路与模型网关的稳定性改进。
 
-[邮件联系](mailto:amazingzsys@gmail.com)
+**邮箱** `amazingzsys@gmail.com` · [个人网站](https://www.113324.xyz)
 
 ## 代表项目
 
