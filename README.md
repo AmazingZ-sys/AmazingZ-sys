@@ -12,6 +12,7 @@
 
 ## 代表项目
 
+- **ColabPulse** · 基于 Google Colab CLI 的跨平台桌面控制台，支持多账号管理、GPU 实例实时监控、Google Drive 自动挂载和 SSH 多端口转发。[源码](https://github.com/AmazingZ-sys/colab-pulse) · [安装包](https://github.com/AmazingZ-sys/colab-pulse/releases)
 - **Psyduck** · 个人作品集与内容发布平台，已搭建可独立运行的 Next.js Web 和 Hono API，产品功能仍在开发中。[项目仓库](https://github.com/AmazingZ-sys/Psyduck)
 - **Trip Monitoring Client** · 使用 Electron 和 Python 构建跨平台票价监控客户端，支持机票与 12306 动车票价格对比、定时查询和 Docker 自托管。[源码](https://github.com/AmazingZ-sys/trip-monitoring-client) · [安装包](https://github.com/AmazingZ-sys/trip-monitoring-client/releases)
 - **Financial Radar** · 金融与链上数据研究工作台，使用 Vue 3 和 Hono 提供数据查询与规则告警，由 PostgreSQL 保存原始证据，Redis/BullMQ 调度采集任务。[项目仓库](https://github.com/AmazingZ-sys/financial-radar)
